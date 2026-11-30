@@ -4507,6 +4507,150 @@ window.COACH_PLANS = {
           }]
         }
       ]
+    },
+
+    // ================================================================
+    {
+      id: 'w27',
+      number: 27,
+      title: 'Down week — the hip decides',
+      dateRange: '30 November–6 December',
+      year: 2026,
+      todayId: 'mon',
+      stats: {
+        runKm: '~28 km',
+        bikeKm: '~35 km',
+        swimM: '0m',
+        totalHours: '~3:45'
+      },
+      focusHtml: 'Scheduled down week, and a sensible one to be careful in. Last week the gym was closed and the weather stopped the outdoor sessions, so only Monday\'s run landed, and the hip started to ache towards the end of the week — noticeable walking around, not on the bike. The rule for this week is that the hip decides. An easy run today is the test: if it\'s quiet during the run and when you\'re walking around the next morning, Tuesday\'s race-pace reps go ahead at down-week volume (2 x 2km, outdoors if the weather allows). If not, the hard session becomes a ride and nothing is lost. Six weeks is plenty of time to get a good race out of what\'s already banked; trying to make up two missed weeks is the thing that would cost you. Saturday is the ride and Sunday the long run, as you suggested, a little shorter than usual.',
+      days: [
+        {
+          id: 'mon', day: 'Mon', date: '30 Nov',
+          name: 'Easy run — hip check', meta: '4 km · 25 min',
+          sessions: [{
+            name: 'Easy run — hip check', meta: '4 km · 25 min',
+            headline: 'The test run — how the hip feels decides the rest of the week',
+            warmUp: 'First km deliberately slow.',
+            mainSet: '4 km at very easy pace, conversational throughout. Walk if anything niggles.',
+            coolDown: 'Last 500m drop to walk.',
+            focus: 'Not a fitness session — a check. How the hip feels during the run, and when you\'re walking around tomorrow morning, is what matters.',
+            paces: ['5:00–5:20 /km', 'HR <145', 'RPE 2–3'],
+            considerations: [
+              'Stop and walk home if the hip hurts while running — don\'t finish it for the sake of it',
+              'Tomorrow morning: if walking around is no worse than last week, Tuesday is on'
+            ],
+            importance: 'Tells us whether this week can include running quality or not.'
+          }]
+        },
+        {
+          id: 'tue', day: 'Tue', date: '1 Dec',
+          name: 'Run quality — 2 × 2 km race pace', meta: '10 km · 48 min',
+          sessions: [{
+            name: 'Race-pace reps — 2 × 2 km', meta: '10 km · 48 min',
+            headline: 'Race-pace reps at down-week volume — only if the hip check was clean',
+            warmUp: [
+              '15 min easy jog at 5:00–5:15/km',
+              '4 × 100m strides — build to fast, not sprints'
+            ],
+            mainSet: [
+              '2 x 2km at 3:44–3:48/km — controlled hard, RPE 8, even pace across both',
+              '2–3 min walk between the two reps'
+            ],
+            coolDown: '10 min easy jog at 5:00–5:15/km.',
+            focus: 'Same pace and session as W26, which hasn\'t been run outdoors yet — volume cut to two reps for the down week and the hip.',
+            paces: ['Reps: 3:44–3:48 /km', 'Recovery: 2–3 min walk', 'HR 165–172'],
+            considerations: [
+              'If the hip check wasn\'t clean, swap this for an easy ride and carry on — the reps aren\'t going anywhere',
+              'Outdoors if the weather allows; treadmill only as a fallback, with 1% incline',
+              'Stop after one rep if the hip changes your stride. Note each rep\'s pace for the check-in'
+            ],
+            importance: 'The one quality run this week, and only if the hip allows it.'
+          }]
+        },
+        {
+          id: 'wed', day: 'Wed', date: '2 Dec',
+          name: 'Rest', meta: 'See how the hip responds', rest: true,
+          sessions: [{
+            name: 'Rest', meta: 'Full rest day',
+            headline: 'Rest — a day to see how the hip responds to Tuesday',
+            warmUp: '—',
+            mainSet: 'No structured training. Optional 15 min mobility.',
+            coolDown: '—',
+            focus: 'Gives the hip a day to show whether it\'s happy before any more running.',
+            paces: [],
+            considerations: [],
+            importance: 'Recovery between the quality day and Thursday\'s run.'
+          }]
+        },
+        {
+          id: 'thu', day: 'Thu', date: '3 Dec',
+          name: 'Easy run', meta: '5 km · 30 min',
+          sessions: [{
+            name: 'Easy run', meta: '5 km · 30 min',
+            headline: 'Easy, and a second hip check before the weekend',
+            warmUp: 'First km deliberately slow.',
+            mainSet: '5 km continuous at easy aerobic pace, conversational throughout.',
+            coolDown: 'Last 500m drop to walk.',
+            focus: 'Keeps the legs ticking over, and tells us whether Sunday\'s long run is a good idea.',
+            paces: ['4:50–5:10 /km', 'HR <150', 'RPE 3'],
+            considerations: ['Same rule as Monday — stop and walk if the hip hurts'],
+            importance: 'Easy aerobic volume, kept modest this week.'
+          }]
+        },
+        {
+          id: 'fri', day: 'Fri', date: '4 Dec',
+          name: 'Rest', meta: 'Protects the weekend', rest: true,
+          sessions: [{
+            name: 'Rest', meta: 'Full rest day',
+            headline: 'Full rest',
+            warmUp: '—',
+            mainSet: 'No structured training. Optional 15 min mobility.',
+            coolDown: '—',
+            focus: 'The buffer before the weekend.',
+            paces: [],
+            considerations: [],
+            importance: 'Friday as the rest day — the slot that hasn\'t been landing.'
+          }]
+        },
+        {
+          id: 'sat', day: 'Sat', date: '5 Dec',
+          name: 'Easy ride — Z2', meta: '60–75 min', rest: true,
+          sessions: [{
+            name: 'Easy ride — Z2', meta: '60–75 min · easy',
+            headline: 'Swapped with Sunday, as you suggested — ride Saturday, long run Sunday',
+            warmUp: 'Easy spin to start.',
+            mainSet: '60–75 min steady Zone 2, conversational throughout, flat or rolling. No hard efforts.',
+            coolDown: 'Easy spin to finish.',
+            focus: 'Aerobic work that doesn\'t load the hip the way running does, and it keeps Sunday\'s long run fresh.',
+            paces: ['Zone 2 — conversational, RPE 3–4'],
+            considerations: [
+              'No hill repeats or blocks — easy means easy',
+              'Skip freely if the weather is grim; it isn\'t a session to make up'
+            ],
+            importance: 'Keeps fitness ticking over while the hip settles.'
+          }]
+        },
+        {
+          id: 'sun', day: 'Sun', date: '6 Dec',
+          name: 'Long run', meta: '10 km · 52 min',
+          sessions: [{
+            name: 'Long run — easy', meta: '10 km · 52 min',
+            headline: 'Easy long run — trimmed to 10km for the down week and the hip',
+            warmUp: 'First 1–2 km deliberately slow — let HR rise naturally.',
+            mainSet: '10 km continuous at easy aerobic pace (HR <150) — steady, conversational, no pace-chasing.',
+            coolDown: 'Last 500m easy, then walk. Refuel within 20 min.',
+            focus: 'The last easy long run was 13km on 8 Nov. It goes back toward 12–13km next week if the hip allows.',
+            paces: ['Easy: 4:45–5:00 /km', 'HR <150'],
+            considerations: [
+              'Only if the hip has been quiet all week — otherwise 8km, or ride instead',
+              'Stop and walk if it starts to hurt',
+              'Easy means easy — no threshold segments this time'
+            ],
+            importance: 'Aerobic volume and durability, with no speed work attached.'
+          }]
+        }
+      ]
     }
 
   ]
