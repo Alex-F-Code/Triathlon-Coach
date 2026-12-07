@@ -4657,7 +4657,7 @@ window.COACH_PLANS = {
     {
       id: 'w28',
       number: 28,
-      title: 'Final peak week — race pace on the treadmill, set up to help',
+      title: 'Race pace on the treadmill, set up to help',
       dateRange: '7–13 December',
       year: 2026,
       todayId: 'mon',
@@ -4667,7 +4667,7 @@ window.COACH_PLANS = {
         swimM: '0m',
         totalHours: '~4:15'
       },
-      focusHtml: 'Hip settled, and a session, a long run and a ride back in the legs — good. This is the last full-load week before the taper starts on the 14th, so it carries the last big race-pace session and one tempo. Volume stays at about 35km rather than the mid-40s we talked about: five weeks out, extra mileage no longer turns into fitness by January, and the hip has only just settled. Sessions are on the treadmill with the weather, and it has been your weaker surface at these paces, so they\'re set up to help: 1% incline, fan on, and the reps step up in speed (15.8, 16.0, 16.1 km/h) the way your VO2 session did in October, rather than holding one number from the first step. Speeds are in km/h so you can set the belt directly.',
+      focusHtml: 'Hip settled, and a session, a long run and a ride back in the legs — good. You suggested leaving the taper late and I agree: this is the first of two or three full-load weeks before a short taper, so it carries a big race-pace session and one tempo. Volume stays at about 35km rather than the mid-40s we talked about, because the hip has only just settled and there isn\'t time left to absorb big jumps. Sessions are on the treadmill with the weather, and it has been your weaker surface at these paces, so they\'re set up to help: 1% incline, fan on, and the reps step up in speed (15.8, 16.0, 16.1 km/h) the way your VO2 session did in October, rather than holding one number from the first step. Speeds are in km/h so you can set the belt directly.',
       days: [
         {
           id: 'mon', day: 'Mon', date: '7 Dec',
@@ -4689,7 +4689,7 @@ window.COACH_PLANS = {
           name: 'Run quality — 3 × 2 km race pace', meta: '11 km · 52 min',
           sessions: [{
             name: 'Race-pace reps — 3 × 2 km', meta: '11 km · 52 min',
-            headline: 'The last big race-pace session before the taper — on the treadmill, set up to help',
+            headline: 'A big race-pace session — on the treadmill, set up to help',
             warmUp: [
               '12–15 min easy jog at 5:00–5:15/km (11.4–12.0 km/h)',
               '4 × 20s relaxed strides'
@@ -4706,7 +4706,7 @@ window.COACH_PLANS = {
               'Bail rule: 2 reps if the 3rd feels like a genuine reach',
               'Note each rep\'s speed and how it felt for the check-in'
             ],
-            importance: 'The key session of the final Peak week.'
+            importance: 'The key session of the week.'
           }]
         },
         {
@@ -4765,11 +4765,11 @@ window.COACH_PLANS = {
           name: 'Long run', meta: '11 km · 55 min',
           sessions: [{
             name: 'Long run — easy', meta: '11 km · 55 min',
-            headline: 'The last long run before the taper — easy, and shorter than the 13km you\'ve done',
+            headline: 'Easy long run — shorter than the 13km you\'ve done, while the hip beds in',
             warmUp: 'First 1–2 km deliberately slow — let HR rise naturally.',
             mainSet: '11 km continuous at easy aerobic pace (HR <150) — steady, conversational, no pace-chasing.',
             coolDown: 'Last 500m easy, then walk. Refuel within 20 min.',
-            focus: 'Easy means easy — tempo and race pace have their own days, and the taper starts next week.',
+            focus: 'Easy means easy — tempo and race pace have their own days. It can grow again next week if the hip stays quiet.',
             paces: ['Easy: 4:45–5:00 /km', 'HR <150'],
             considerations: [
               'Swap with Sunday\'s ride if that suits the weekend better, as you did last week',
@@ -4783,7 +4783,7 @@ window.COACH_PLANS = {
           name: 'Easy ride', meta: 'Your distance/effort', rest: true,
           sessions: [{
             name: 'Easy/moderate ride — your call', meta: 'Distance and effort flexible',
-            headline: 'Easy, weather permitting — the last Sunday before the taper',
+            headline: 'Easy, weather permitting',
             warmUp: 'However you\'d normally start.',
             mainSet: 'Ride at whatever distance and effort suits the day. No blocks needed.',
             coolDown: 'Easy spin to finish.',
