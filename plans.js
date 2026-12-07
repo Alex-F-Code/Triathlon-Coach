@@ -4651,6 +4651,149 @@ window.COACH_PLANS = {
           }]
         }
       ]
+    },
+
+    // ================================================================
+    {
+      id: 'w28',
+      number: 28,
+      title: 'Final peak week — race pace on the treadmill, set up to help',
+      dateRange: '7–13 December',
+      year: 2026,
+      todayId: 'mon',
+      stats: {
+        runKm: '~35 km',
+        bikeKm: '~25 km',
+        swimM: '0m',
+        totalHours: '~4:15'
+      },
+      focusHtml: 'Hip settled, and a session, a long run and a ride back in the legs — good. This is the last full-load week before the taper starts on the 14th, so it carries the last big race-pace session and one tempo. Volume stays at about 35km rather than the mid-40s we talked about: five weeks out, extra mileage no longer turns into fitness by January, and the hip has only just settled. Sessions are on the treadmill with the weather, and it has been your weaker surface at these paces, so they\'re set up to help: 1% incline, fan on, and the reps step up in speed (15.8, 16.0, 16.1 km/h) the way your VO2 session did in October, rather than holding one number from the first step. Speeds are in km/h so you can set the belt directly.',
+      days: [
+        {
+          id: 'mon', day: 'Mon', date: '7 Dec',
+          name: 'Easy run', meta: '4 km · 25 min',
+          sessions: [{
+            name: 'Easy run', meta: '4 km · 25 min',
+            headline: 'Easy — first Monday back with the hip quiet',
+            warmUp: 'First km deliberately slow.',
+            mainSet: '4 km continuous at easy aerobic pace, conversational throughout (about 11.6–12.4 km/h on the treadmill).',
+            coolDown: 'Last 500m drop to walk.',
+            focus: 'Keeps the legs moving ahead of tomorrow\'s race-pace reps.',
+            paces: ['4:50–5:10 /km', 'HR <150', 'RPE 3'],
+            considerations: ['If the hip says anything, stop and tell me — the plan flexes around it'],
+            importance: 'Easy aerobic volume feeding tomorrow\'s quality session.'
+          }]
+        },
+        {
+          id: 'tue', day: 'Tue', date: '8 Dec',
+          name: 'Run quality — 3 × 2 km race pace', meta: '11 km · 52 min',
+          sessions: [{
+            name: 'Race-pace reps — 3 × 2 km', meta: '11 km · 52 min',
+            headline: 'The last big race-pace session before the taper — on the treadmill, set up to help',
+            warmUp: [
+              '12–15 min easy jog at 5:00–5:15/km (11.4–12.0 km/h)',
+              '4 × 20s relaxed strides'
+            ],
+            mainSet: [
+              '3 x 2km at 3:44–3:48/km, stepping up: 15.8, 16.0, then 16.1 km/h at 1% incline — controlled hard, RPE 8',
+              '2–3 min walk between each rep'
+            ],
+            coolDown: '8–10 min easy jog at 5:00–5:15/km.',
+            focus: 'These reps have never had a clean run: the W25 treadmill attempt stopped at 2.5 reps and W26 was lost to the weather. The stepped speeds are the trick that worked in October (16.4, 16.5, 16.6 on the VO2 reps) — start under the pace, finish at it. This is the nearest test of 3:42 for ten kilometres: whether 3:44–3:48 is under control for two continuous kilometres.',
+            paces: ['Reps: 3:44–3:48 /km = 15.8–16.1 km/h', 'Incline: 1%', 'Recovery: 2–3 min walk', 'HR 165–172'],
+            considerations: [
+              'Fan on, towel and drink to hand — heat is part of why the treadmill feels harder',
+              'Bail rule: 2 reps if the 3rd feels like a genuine reach',
+              'Note each rep\'s speed and how it felt for the check-in'
+            ],
+            importance: 'The key session of the final Peak week.'
+          }]
+        },
+        {
+          id: 'wed', day: 'Wed', date: '9 Dec',
+          name: 'Rest — or a short easy run', meta: 'Your call', rest: true,
+          sessions: [{
+            name: 'Rest — optional short easy run', meta: 'Your call',
+            headline: 'Between the two quality days',
+            warmUp: '—',
+            mainSet: 'Rest. If the legs are good, 4km very easy (about 11.6–12.4 km/h) is fine — nothing prescribed.',
+            coolDown: '—',
+            focus: 'The hip has only just settled, so this is the day to skip if there\'s any doubt.',
+            paces: [],
+            considerations: ['Skipping it costs nothing'],
+            importance: 'Recovery before Thursday\'s tempo.'
+          }]
+        },
+        {
+          id: 'thu', day: 'Thu', date: '10 Dec',
+          name: 'Tempo run — 2 × 12 min', meta: '10 km · 48 min',
+          sessions: [{
+            name: 'Tempo run — 2 × 12 min', meta: '10 km · 48 min',
+            headline: 'The tempo that never happened in W26 — first since the 3:58 and 3:55 blocks in W25',
+            warmUp: '2–2.5 km easy at 5:00–5:15/km, building gradually. 4 × 20s relaxed strides to finish.',
+            mainSet: [
+              '2 x 12 min at 3:55–4:00/km (15.0–15.3 km/h at 1% incline) — threshold-adjacent, RPE 7–8',
+              '2 min easy jog or walk between the two blocks'
+            ],
+            coolDown: '8–10 min easy jog at 5:00–5:15/km, then walk. Refuel within 20 min.',
+            focus: 'Same band as W25, in the 12-minute blocks that were planned for W26.',
+            paces: ['Tempo: 3:55–4:00 /km = 15.0–15.3 km/h', 'Incline: 1%', 'Tempo HR: 162–170'],
+            considerations: [
+              'Drop to 2 x 10 min if the legs are flat after Tuesday',
+              'Outdoors if the weather turns kind — it has been the better surface for you'
+            ],
+            importance: 'The week\'s second quality session — sustained pace at the edge of threshold.'
+          }]
+        },
+        {
+          id: 'fri', day: 'Fri', date: '11 Dec',
+          name: 'Rest', meta: 'Protects Saturday', rest: true,
+          sessions: [{
+            name: 'Rest', meta: 'Full rest day',
+            headline: 'Full rest — Friday stays the rest day',
+            warmUp: '—',
+            mainSet: 'No structured training. Optional 15 min mobility.',
+            coolDown: '—',
+            focus: 'The buffer before Saturday\'s long run.',
+            paces: [],
+            considerations: [],
+            importance: 'The one genuinely full rest day.'
+          }]
+        },
+        {
+          id: 'sat', day: 'Sat', date: '12 Dec',
+          name: 'Long run', meta: '11 km · 55 min',
+          sessions: [{
+            name: 'Long run — easy', meta: '11 km · 55 min',
+            headline: 'The last long run before the taper — easy, and shorter than the 13km you\'ve done',
+            warmUp: 'First 1–2 km deliberately slow — let HR rise naturally.',
+            mainSet: '11 km continuous at easy aerobic pace (HR <150) — steady, conversational, no pace-chasing.',
+            coolDown: 'Last 500m easy, then walk. Refuel within 20 min.',
+            focus: 'Easy means easy — tempo and race pace have their own days, and the taper starts next week.',
+            paces: ['Easy: 4:45–5:00 /km', 'HR <150'],
+            considerations: [
+              'Swap with Sunday\'s ride if that suits the weekend better, as you did last week',
+              'Stop and walk if the hip complains'
+            ],
+            importance: 'Aerobic volume and durability, with no speed work attached.'
+          }]
+        },
+        {
+          id: 'sun', day: 'Sun', date: '13 Dec',
+          name: 'Easy ride', meta: 'Your distance/effort', rest: true,
+          sessions: [{
+            name: 'Easy/moderate ride — your call', meta: 'Distance and effort flexible',
+            headline: 'Easy, weather permitting — the last Sunday before the taper',
+            warmUp: 'However you\'d normally start.',
+            mainSet: 'Ride at whatever distance and effort suits the day. No blocks needed.',
+            coolDown: 'Easy spin to finish.',
+            focus: 'Keeps bike fitness ticking over without adding to the week.',
+            paces: ['Whatever feels right — no target'],
+            considerations: ['Skip or shorten freely'],
+            importance: 'Keeping a light bike habit going keeps a future triathlon return cheap.'
+          }]
+        }
+      ]
     }
 
   ]
