@@ -4794,6 +4794,150 @@ window.COACH_PLANS = {
           }]
         }
       ]
+    },
+
+    // ================================================================
+    {
+      id: 'w29',
+      number: 29,
+      title: 'Race pace outdoors — last full-load week',
+      dateRange: '14–20 December',
+      year: 2026,
+      todayId: 'mon',
+      stats: {
+        runKm: '~37 km',
+        bikeKm: '~25 km',
+        swimM: '0m',
+        totalHours: '~4:00'
+      },
+      focusHtml: 'All three 2km reps done on the treadmill at 15.8, 16.0 and 16.1 km/h, the last one at RPE 9, then a long run on Friday and 40 minutes at 4:15 on Saturday and still feeling good: the base is holding up. This is the last full-load week. The one thing the race still needs is a clean 3 x 2km at 3:44–3:48 <b>outdoors</b>, where you are stronger, so Tuesday repeats the same session on the road (treadmill only if the weather rules it out). The target is the last rep at RPE 8 or below, not a faster number. Thursday is a repeat of last week\'s tempo, and Saturday is an easy long run. Fri and Sat both carried more than planned last week, so Friday is a full rest this time and Saturday stays easy, ahead of Christmas week and the short taper.',
+      days: [
+        {
+          id: 'mon', day: 'Mon', date: '14 Dec',
+          name: 'Easy run', meta: '4 km · 25 min',
+          sessions: [{
+            name: 'Easy run', meta: '4 km · 25 min',
+            headline: 'Easy — legs fresh for tomorrow',
+            warmUp: 'First km deliberately slow.',
+            mainSet: '4 km continuous at easy aerobic pace, conversational throughout (about 11.6–12.4 km/h on the treadmill).',
+            coolDown: 'Last 500m drop to walk.',
+            focus: 'Keeps the legs moving after a big weekend, ahead of Tuesday\'s race-pace reps.',
+            paces: ['4:50–5:10 /km', 'HR <150', 'RPE 3'],
+            considerations: ['Genuinely easy: Saturday\'s 4:15 was steady, so today is the day to run well under it'],
+            importance: 'Easy aerobic volume feeding tomorrow\'s quality session.'
+          }]
+        },
+        {
+          id: 'tue', day: 'Tue', date: '15 Dec',
+          name: 'Run quality — 3 × 2 km race pace, outdoors', meta: '11 km · 52 min',
+          sessions: [{
+            name: 'Race-pace reps — 3 × 2 km', meta: '11 km · 52 min',
+            headline: 'The same session as last Tuesday, this time on the road',
+            warmUp: [
+              '12–15 min easy jog at 5:00–5:15/km',
+              '4 × 20s relaxed strides'
+            ],
+            mainSet: [
+              '3 x 2km at 3:44–3:48/km, stepping up: 3:48, 3:46, then 3:44/km — controlled hard, RPE 8',
+              '2–3 min walk between each rep'
+            ],
+            coolDown: '8–10 min easy jog at 5:00–5:15/km.',
+            focus: 'Last week you finished all three on the treadmill with the last rep at RPE 9. This is the first outdoor run of the session, and the one that tells us whether race pace is nearer 3:44–3:46 or 3:47–3:49. A clean outdoor 3 x 2km with the last rep at RPE 8 or below moves the estimate towards 37:30. Do not chase faster than 3:44.',
+            paces: ['Reps: 3:44–3:48 /km (step 3:48 → 3:46 → 3:44)', 'Treadmill fallback: 15.8, 16.0, 16.1 km/h at 1% incline', 'Recovery: 2–3 min walk', 'HR 165–172'],
+            considerations: [
+              'Pick a flat, straight stretch you can run out and back; check the first rep is not faster than 3:48',
+              'If the weather forces the treadmill, same speeds as last week, and say so in the check-in',
+              'Bail rule: 2 reps if the 3rd feels like a genuine reach',
+              'Note each rep\'s pace and how it felt for the check-in'
+            ],
+            importance: 'The key session of the week, and the best race-pace evidence before January.'
+          }]
+        },
+        {
+          id: 'wed', day: 'Wed', date: '16 Dec',
+          name: 'Rest — or a short easy run', meta: 'Your call', rest: true,
+          sessions: [{
+            name: 'Rest — optional short easy run', meta: 'Your call',
+            headline: 'Between the two quality days',
+            warmUp: '—',
+            mainSet: 'Rest. If the legs are good, 4km very easy (about 11.6–12.4 km/h) is fine — nothing prescribed.',
+            coolDown: '—',
+            focus: 'Skip it if Tuesday took more out of you than expected.',
+            paces: [],
+            considerations: ['Skipping it costs nothing'],
+            importance: 'Recovery before Thursday\'s tempo.'
+          }]
+        },
+        {
+          id: 'thu', day: 'Thu', date: '17 Dec',
+          name: 'Tempo run — 2 × 12 min', meta: '10 km · 48 min',
+          sessions: [{
+            name: 'Tempo run — 2 × 12 min', meta: '10 km · 48 min',
+            headline: 'Tempo — the last proper one before the taper',
+            warmUp: '2–2.5 km easy at 5:00–5:15/km, building gradually. 4 × 20s relaxed strides to finish.',
+            mainSet: [
+              '2 x 12 min at 3:55–4:00/km (15.0–15.3 km/h at 1% incline) — threshold-adjacent, RPE 7–8',
+              '2 min easy jog or walk between the two blocks'
+            ],
+            coolDown: '8–10 min easy jog at 5:00–5:15/km, then walk. Refuel within 20 min.',
+            focus: 'Same session as last Thursday, held rather than progressed: this is a week to sharpen, not add. Go to the quicker end of the band only if it feels easy.',
+            paces: ['Tempo: 3:55–4:00 /km = 15.0–15.3 km/h', 'Incline: 1% on the treadmill', 'Tempo HR: 162–170'],
+            considerations: [
+              'Drop to 2 x 10 min if the legs are flat after Tuesday',
+              'Outdoors if the weather allows'
+            ],
+            importance: 'The week\'s second quality session.'
+          }]
+        },
+        {
+          id: 'fri', day: 'Fri', date: '18 Dec',
+          name: 'Rest', meta: 'Protects Saturday', rest: true,
+          sessions: [{
+            name: 'Rest', meta: 'Full rest day',
+            headline: 'Full rest — Friday stays the rest day',
+            warmUp: '—',
+            mainSet: 'No structured training. Optional 15 min mobility.',
+            coolDown: '—',
+            focus: 'The buffer before Saturday\'s long run. Last week\'s Friday run went well, but this is the last full-load week and the one place to bank freshness.',
+            paces: [],
+            considerations: [],
+            importance: 'The one genuinely full rest day.'
+          }]
+        },
+        {
+          id: 'sat', day: 'Sat', date: '19 Dec',
+          name: 'Long run', meta: '12 km · 60 min',
+          sessions: [{
+            name: 'Long run — easy', meta: '12 km · 60 min',
+            headline: 'Easy long run — 12 km',
+            warmUp: 'First 1–2 km deliberately slow — let HR rise naturally.',
+            mainSet: '12 km continuous at easy aerobic pace (HR <150) — steady, conversational, no pace-chasing.',
+            coolDown: 'Last 500m easy, then walk. Refuel within 20 min.',
+            focus: 'Easy means easy. Last Saturday\'s 4:15 was a good steady run, but this one is for aerobic volume at 4:45–5:00.',
+            paces: ['Easy: 4:45–5:00 /km', 'HR <150'],
+            considerations: [
+              'Swap with Sunday\'s ride if that suits the weekend better',
+              'If your partner has plans for the weekend, flex the day to suit'
+            ],
+            importance: 'Aerobic volume and durability, with no speed work attached.'
+          }]
+        },
+        {
+          id: 'sun', day: 'Sun', date: '20 Dec',
+          name: 'Easy ride', meta: 'Your distance/effort', rest: true,
+          sessions: [{
+            name: 'Easy/moderate ride — your call', meta: 'Distance and effort flexible',
+            headline: 'Easy, weather permitting',
+            warmUp: 'However you\'d normally start.',
+            mainSet: 'Ride at whatever distance and effort suits the day. No blocks needed.',
+            coolDown: 'Easy spin to finish.',
+            focus: 'Keeps bike fitness ticking over without adding to the week.',
+            paces: ['Whatever feels right — no target'],
+            considerations: ['Skip or shorten freely'],
+            importance: 'Keeping a light bike habit going keeps a future triathlon return cheap.'
+          }]
+        }
+      ]
     }
 
   ]
