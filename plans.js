@@ -4938,6 +4938,143 @@ window.COACH_PLANS = {
           }]
         }
       ]
+    },
+
+    // ================================================================
+    {
+      id: 'w30',
+      number: 30,
+      title: 'Christmas week — one sharp session, then ease in',
+      dateRange: '21–27 December',
+      year: 2026,
+      todayId: 'mon',
+      stats: {
+        runKm: '~30 km',
+        bikeKm: '~25 km',
+        swimM: '0m',
+        totalHours: '~3:30'
+      },
+      focusHtml: 'Last week you did two reps, felt terrible, and called it. That was the right call, and being ill most of the week isn\'t a fitness reading, so nothing about the race estimate moves because of it: still about 37:50, range 37:30–38:20. You\'re back and feeling fine, so this week is about one good session and no catching up. The tempo and the third rep are not made up. The single quality session is 5 x 1km at 3:42–3:45, which is the shape you already ran as 6 x 1km at an average of 3:41 and RPE 8 in September: shorter reps, a proven format, a confidence builder rather than another test of whether you can survive 2km at that pace. It sits on Wednesday, with Monday easy and Tuesday a rest, so you go in fresh. Thursday and Christmas Day are nothing-prescribed days. Saturday is an easy long run. Next week (28 Dec) the taper starts.',
+      days: [
+        {
+          id: 'mon', day: 'Mon', date: '21 Dec',
+          name: 'Easy run', meta: '5 km · 28 min',
+          sessions: [{
+            name: 'Easy run', meta: '5 km · 28 min',
+            headline: 'Easy — the test that you\'re properly back',
+            warmUp: 'First km deliberately slow.',
+            mainSet: '5 km continuous at easy aerobic pace, conversational throughout (about 11.6–12.4 km/h on the treadmill).',
+            coolDown: 'Last 500m drop to walk.',
+            focus: 'Gentle re-entry after a quiet week. If it feels flat, shorten it; do not push through.',
+            paces: ['4:50–5:10 /km', 'HR <150', 'RPE 3'],
+            considerations: ['If you are not feeling normal by the end of today, say so and Wednesday becomes an easy run instead'],
+            importance: 'Easy aerobic volume and a check that the legs are back.'
+          }]
+        },
+        {
+          id: 'tue', day: 'Tue', date: '22 Dec',
+          name: 'Rest — or a short easy run', meta: 'Your call', rest: true,
+          sessions: [{
+            name: 'Rest — optional short easy run', meta: 'Your call',
+            headline: 'Buffer before Wednesday',
+            warmUp: '—',
+            mainSet: 'Rest. If you feel like moving, 4km very easy (about 11.6–12.4 km/h) is fine, nothing prescribed.',
+            coolDown: '—',
+            focus: 'Wednesday is the only hard session this week, so be fresh for it.',
+            paces: [],
+            considerations: ['Skipping it costs nothing'],
+            importance: 'Freshness for tomorrow.'
+          }]
+        },
+        {
+          id: 'wed', day: 'Wed', date: '23 Dec',
+          name: 'Run quality — 5 × 1 km race pace', meta: '10 km · 48 min',
+          sessions: [{
+            name: 'Race-pace reps — 5 × 1 km', meta: '10 km · 48 min',
+            headline: 'Shorter reps at race pace — outdoors if you can',
+            warmUp: [
+              '12–15 min easy jog at 5:00–5:15/km',
+              '4 × 20s relaxed strides'
+            ],
+            mainSet: [
+              '5 x 1km at 3:42–3:45/km — controlled hard, RPE 7–8',
+              '2 min walk between each rep'
+            ],
+            coolDown: '8–10 min easy jog at 5:00–5:15/km.',
+            focus: 'Your 6 x 1km in September averaged 3:41 at RPE 8. This is the same shape with one fewer rep, a week after being ill, so it should feel familiar. Start at 3:45 and let it come down to 3:42–3:43 only if it is controlled. The aim is to finish feeling you could have done another.',
+            paces: ['Reps: 3:42–3:45 /km', 'Treadmill fallback: 16.0–16.2 km/h at 1% incline', 'Recovery: 2 min walk', 'HR 165–172'],
+            considerations: [
+              'Stop at 4 reps if the 4th feels like a grind, and do not make it up',
+              'If you are not right after Monday, swap this for an easy 5km and we move on',
+              'Note each rep\'s pace and how it felt for the check-in'
+            ],
+            importance: 'The week\'s only quality session, and the last proper one before the taper.'
+          }]
+        },
+        {
+          id: 'thu', day: 'Thu', date: '24 Dec',
+          name: 'Rest', meta: 'Christmas Eve', rest: true,
+          sessions: [{
+            name: 'Rest', meta: 'Full rest day',
+            headline: 'Full rest — Christmas Eve',
+            warmUp: '—',
+            mainSet: 'No structured training. Optional 15 min mobility or a walk.',
+            coolDown: '—',
+            focus: 'Recovery after Wednesday, ahead of the holiday.',
+            paces: [],
+            considerations: [],
+            importance: 'The one genuinely full rest day.'
+          }]
+        },
+        {
+          id: 'fri', day: 'Fri', date: '25 Dec',
+          name: 'Christmas Day — optional short run', meta: 'Your call', rest: true,
+          sessions: [{
+            name: 'Optional easy run', meta: 'Your call',
+            headline: 'Nothing prescribed',
+            warmUp: '—',
+            mainSet: 'If you fancy it, 4–5km easy (4:50–5:10/km). Otherwise rest.',
+            coolDown: '—',
+            focus: 'A short easy run is fine if it suits the day, but there is no need for one.',
+            paces: ['4:50–5:10 /km', 'RPE 3'],
+            considerations: ['Skipping it costs nothing'],
+            importance: 'Easy volume only if it fits.'
+          }]
+        },
+        {
+          id: 'sat', day: 'Sat', date: '26 Dec',
+          name: 'Long run', meta: '11 km · 55 min',
+          sessions: [{
+            name: 'Long run — easy', meta: '11 km · 55 min',
+            headline: 'Easy long run — 11 km',
+            warmUp: 'First 1–2 km deliberately slow — let HR rise naturally.',
+            mainSet: '11 km continuous at easy aerobic pace (HR <150) — steady, conversational, no pace-chasing.',
+            coolDown: 'Last 500m easy, then walk. Refuel within 20 min.',
+            focus: 'Easy means easy. Shorter than last week\'s 12km because this is a lighter week, not a step back.',
+            paces: ['Easy: 4:45–5:00 /km', 'HR <150'],
+            considerations: [
+              'Swap with Sunday\'s ride if that suits the holiday better',
+              'If your partner has plans, flex the day to suit'
+            ],
+            importance: 'Aerobic volume and durability, with no speed work attached.'
+          }]
+        },
+        {
+          id: 'sun', day: 'Sun', date: '27 Dec',
+          name: 'Easy ride', meta: 'Your distance/effort', rest: true,
+          sessions: [{
+            name: 'Easy/moderate ride — your call', meta: 'Distance and effort flexible',
+            headline: 'Easy, weather permitting',
+            warmUp: 'However you\'d normally start.',
+            mainSet: 'Ride at whatever distance and effort suits the day. No blocks needed.',
+            coolDown: 'Easy spin to finish.',
+            focus: 'Keeps bike fitness ticking over without adding to the week.',
+            paces: ['Whatever feels right — no target'],
+            considerations: ['Skip or shorten freely'],
+            importance: 'Keeping a light bike habit going keeps a future triathlon return cheap.'
+          }]
+        }
+      ]
     }
 
   ]
